@@ -71,7 +71,7 @@
 
 % ---------------- Profile ----------------
 \cvsection{Profile}
-I am currently an Algorithm Expert at Alibaba Group (Token Hub · MaaS), focusing on automatic evaluation and long-horizon agent technologies, driving both frontier research and real-world business applications. I joined Alibaba as a full-time employee through the 2025 Alistar ({\cjkfont 阿里星}) campus recruitment program. I received my Ph.D. in Computer Science and Technology from Beijing Institute of Technology, advised by Prof. Xian-Ling Mao ({\cjkfont 毛先领}); during my research internships I was primarily mentored by Yan Wang ({\cjkfont 王琰}). My doctoral dissertation was honored with the 2026 CIPS Outstanding Doctoral Dissertation Award ({\cjkfont 中国中文信息学会优秀博士学位论文奖}).
+I am currently an Algorithm Expert at Alibaba Group (Token Hub · MaaS), focusing on automatic evaluation and long-horizon agent technologies, driving both frontier research and real-world business applications. I joined Alibaba as a full-time employee through the 2025 Alistar ({\cjkfont 阿里星}) campus recruitment program. I received my Ph.D. in Computer Science and Technology from Beijing Institute of Technology, advised by Prof. Xian-Ling Mao ({\cjkfont 毛先领}); during my research internships I was primarily mentored by Yan Wang ({\cjkfont 王琰}). My Ph.D. thesis won the 2026 CIPS Outstanding Doctoral Dissertation Award.
 
 My work spans both academia and industry: I have published at top-tier AI venues including ICLR, NeurIPS, ICML, ACL, EMNLP, ACM MM, SIGKDD, and TOIS, with representative works such as \textit{Copy is All You Need}, \textit{Block-Attention}, and \textit{Contrastive Search}, accumulating over 1{,}900 citations on Google Scholar.
 
@@ -99,6 +99,7 @@ Token Hub (ATH) -- MaaS, Agent Systems. Joined via the 2025 Alistar ({\cjkfont �
   \item Lead researcher on \textbf{Marco DeepResearch}, Alibaba's flagship agentic-research effort (agentic harness, agentic memory, agentic search, self-evolving skills).
   \item Designed \textbf{HSCodeComp}, an expert-level hierarchical-rule-application agent benchmark with 26 tariff experts and 23 evaluated LLMs/agents; received the \textbf{ACL 2026 Best Resource Award}.
   \item Proposed \textbf{Table-as-Search}, a structured table-completion paradigm unifying Deep/Wide/DeepWide agentic information seeking.
+  \item Released \textbf{DeepWideSearch}, the first benchmark integrating depth and width in agentic information seeking (220 questions across 15 domains).
 \end{itemize}
 
 \textbf{Tencent TEG --- Research Intern} {\small\color{muted}(Intern)} \hfill \textit{Apr. 2025 -- Jun. 2025}\\
@@ -122,6 +123,7 @@ Text generation and retrieval-augmented generation. Contributed to \href{https:/
 \begin{itemize}
   \item Proposed \textbf{Copy-Generator} (\textit{Copy is All You Need}, ICLR 2023), a copy-based text-generation paradigm.
   \item Co-developed \textbf{Contrastive Search / SimCTG} (NeurIPS 2022, Spotlight); the decoding method was later integrated into HuggingFace \texttt{transformers} (v4.24.0) as a built-in decoding strategy.
+  \item Co-developed \textbf{AutoDeco} (ICLR 2026), an end-to-end architecture that learns token-level decoding control (temperature/top-p) instead of manual tuning.
 \end{itemize}
 
 \textbf{IBM Research --- China --- Research Intern} {\small\color{muted}(Intern)} \hfill \textit{2019}\\
@@ -140,6 +142,8 @@ Dialogue systems.
 
 \pubitem{Yongshi Ye, Hui Jiang, Feihu Jiang, \textbf{Tian Lan}, Yichao Du, Biao Fu, Xiaodong Shi, Qianghuai Jia, Longyue Wang, Weihua Luo. \textit{UMEM: Unified Memory Extraction and Management Framework for Generalizable Memory.} \venue{ICML 2026}.}
 
+\pubitem{Zhichao Wang, Dongyang Ma, Xinting Huang, Deng Cai, \textbf{Tian Lan}, Jiahao Xu, Haitao Mi, Xiaoying Tang, Yan Wang. \textit{The End of Manual Decoding: Towards Truly End-to-End Language Models.} \venue{ICLR 2026}.}
+
 \pubitem{Rong-Cheng Tu$^{*}$, Zi-Ao Ma$^{*}$, \textbf{Tian Lan}$^{*}$, Yuehao Zhao$^{*}$, Heyan Huang, Xian-Ling Mao. \textit{Automatic Evaluation for Text-to-image Generation: Task-decomposed Framework, Distilled Training, and Meta-evaluation Benchmark.} \venue{ACL 2025}.}
 
 \pubitem{Yi-Fan Lu, Xian-Ling Mao, \textbf{Tian Lan}, Tong Zhang, Yu-Shi Zhu, Heyan Huang. \textit{SEOE: A Scalable and Reliable Semantic Evaluation Framework for Open Domain Event Detection.} \venue{ACL 2025}.}
@@ -156,6 +160,8 @@ Dialogue systems.
 
 \pubitem{Tian-Yi Che, Xian-Ling Mao, \textbf{Tian Lan}, Heyan Huang. \textit{A Hierarchical Context Augmentation Method to Improve Retrieval-Augmented LLMs on Scientific Papers.} \venue{SIGKDD 2024}.}
 
+\pubitem{\textbf{Tian Lan}, Zi-Ao Ma, Yanghao Zhou, Chen Xu, Xian-Ling Mao. \textit{{\cjkfont 生成式文本质量的自动评估方法综述} (A Survey of Automatic Evaluation on the Quality of Generated Text).} \venue{CCL 2024}.}
+
 \pubitem{\textbf{Tian Lan}, Deng Cai, Yan Wang, Yixuan Su, Heyan Huang, Xian-Ling Mao. \textit{Exploring Dense Retrieval for Dialogue Response Selection.} \venue{ACM TOIS 2024}.}
 
 \pubitem{Huayang Li, \textbf{Tian Lan}, Zihao Fu, Deng Cai, Lemao Liu, Nigel Collier, Taro Watanabe, Yixuan Su. \textit{Repetition In Repetition Out: Towards Understanding Neural Text Degeneration from the Data Perspective.} \venue{NeurIPS 2023}.}
@@ -164,11 +170,17 @@ Dialogue systems.
 
 \pubitem{\textbf{Tian Lan}$^{*}$, Deng Cai$^{*}$, Yan Wang, Heyan Huang, Xian-Ling Mao. \textit{Copy is All You Need.} \venue{ICLR 2023}.}
 
+\pubitem{Yixuan Su, \textbf{Tian Lan}$^{*}$, Huayang Li$^{*}$, Jialu Xu, Yan Wang, Deng Cai. \textit{PandaGPT: One Model To Instruction-Follow Them All.} \venue{TLLM 2023 (ACL Workshop)}.}
+
 \pubitem{Yixuan Su, \textbf{Tian Lan}, Yan Wang, Dani Yogatama, Lingpeng Kong, Nigel Collier. \textit{A Contrastive Framework for Neural Text Generation.} \venue{NeurIPS 2022, Spotlight}.}
+
+\pubitem{Yixuan Su, \textbf{Tian Lan}, Yahui Liu, Fangyu Liu, Dani Yogatama, Yan Wang, Lingpeng Kong, Nigel Collier. \textit{Language Models Can See: Plugging Visual Controls in Text Generation.} \venue{Preprint}.}
 
 \pubitem{Heqi Zheng$^{*}$, Xiao Zhang$^{*}$, Zewen Chi$^{*}$, Heyan Huang, Yan Tan, \textbf{Tian Lan}, Wei Wei, Xian-Ling Mao. \textit{Cross-Lingual Phrase Retrieval.} \venue{ACL 2022}.}
 
 \pubitem{Yixuan Su, Fangyu Liu, Zaiqiao Meng, \textbf{Tian Lan}, Lei Shu, Ehsan Shareghi, Nigel Collier. \textit{TaCL: Improving BERT Pre-training with Token-Aware Contrastive Learning.} \venue{NAACL 2022, Findings}.}
+
+\pubitem{Jia-Nan Guo, Xian-Ling Mao, \textbf{Tian Lan}, Rong-Xin Tu, Wei Wei, Heyan Huang. \textit{LASH: Large-Scale Academic Deep Semantic Hashing.} \venue{IEEE TKDE 2021}.}
 
 \pubitem{\textbf{Tian Lan}, Xian-Ling Mao, Wei Wei, Xiaoyan Gao, Heyan Huang. \textit{PONE: A Novel Automatic Evaluation Metric for Open-Domain Generative Dialogue Systems.} \venue{ACM TOIS 2020}.}
 
@@ -177,6 +189,7 @@ Dialogue systems.
 \begin{itemize}
   \item \textbf{Marco DeepResearch} --- Alibaba's agentic DeepResearch stack (agentic harness, memory, search). \href{https://github.com/AIDC-AI/Marco-DeepResearch/}{\projlink{GitHub}}
   \item \textbf{Contrastive Search / SimCTG} --- decoding algorithm integrated into HuggingFace \texttt{transformers} (v4.24.0); 460+ GitHub stars. \href{https://github.com/yxuansu/SimCTG}{\projlink{GitHub}} \href{https://huggingface.co/blog/introducing-csearch}{\projlink{HF Blog}}
+  \item \textbf{Effidit} --- Tencent AI Lab's AI-powered writing assistant; contributed during my research internship. \href{https://effidit.qq.com}{\projlink{Website}}
   \item \textbf{Copy-is-All-You-Need} --- ICLR 2023; 180+ GitHub stars. \href{https://github.com/gmftbyGMFTBY/Copyisallyouneed}{\projlink{GitHub}}
   \item \textbf{CriticEval} --- open-sourced under OpenCompass/InternLM. \href{https://github.com/open-compass/CriticEval}{\projlink{GitHub}}
   \item \textbf{PandaGPT} --- general-purpose multi-modal instruction-following model; 750+ GitHub stars. \href{https://panda-gpt.github.io/}{\projlink{Website}}
@@ -188,7 +201,7 @@ Dialogue systems.
 % ---------------- Awards ----------------
 \cvsection{Awards \& Honors}
 \begin{itemize}
-  \item CIPS Outstanding Doctoral Dissertation Award ({\cjkfont 中国中文信息学会优秀博士学位论文奖}) --- Chinese Information Processing Society of China, Nov. 2026.
+  \item CIPS Outstanding Doctoral Dissertation Award ({\cjkfont 中文信息学会优博}) --- Chinese Information Processing Society of China, Nov. 2026.
   \item ACL 2026 Best Resource Award --- for HSCodeComp. Jul. 2026.
   \item Alistar ({\cjkfont 阿里星}) --- Alibaba Group, 2025.
   \item National Scholarship ({\cjkfont 国家奖学金}) --- Beijing Institute of Technology, 2024.
@@ -204,6 +217,7 @@ Area Chair for ACL Rolling Review (ARR). Peer reviewer for ICLR, AAAI, NeurIPS, 
 % ---------------- Talks ----------------
 \cvsection{Invited Talks}
 \begin{itemize}
+  \item \textit{DeepResearch Agent for Real-World Complex Business Scenarios} --- Invited talk at the Technical Committee Forum ({\cjkfont 专委会论坛}), China Large Model Conference (CLM 2026). Nov. 2026.
   \item \textit{ATH-MaaS Team ACL 2026 Best Resource Paper Sharing: A New Benchmark for Expert-level Deep Search Agents in Real-world Scenarios} --- Alibaba Internal Algorithm Evening Seminar ({\cjkfont 算法晚自习}). Aug. 2026.
   \item \textit{DeepResearch Agent} --- Invited talk (Alibaba Cloud) at ACL 2026. Jul. 2026.
   \item \textit{Agent Harness Practice Guide: Vertical Harness Design for Deep \& Broad Search Tasks} --- Alibaba Internal Algorithm Evening Seminar ({\cjkfont 算法晚自习}). Apr. 2026.
